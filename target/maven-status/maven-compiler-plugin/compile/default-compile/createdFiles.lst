@@ -1,0 +1,10 @@
+db\Conexion.class
+Main.class
+repository\EstudianteRepository.class
+model\Cursos.class
+repository\CategoriaRepository.class
+repository\CursosRepository.class
+model\Inscripcion.class
+model\Categorias.class
+repository\InscripcionRepository.class
+model\Estudiantes.class
